@@ -1,0 +1,13 @@
+.service{
+    width: 25%;
+    display: inline-block;
+    text-align: center;
+}
+h1{text-align: center;}
+i{color: rgb(192, 122, 122);
+  
+}
+.dark{
+    background-color: rgb(14, 14, 14);
+    color: white;
+}
